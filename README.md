@@ -1,2 +1,2 @@
 # SGA-Diplomados-Online
-Diplomado en Programación (Python/Java/C++
+Diplomado en Programación (Python/Java/C++)
